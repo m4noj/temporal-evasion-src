@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this research package, please cite the archived version and the accompanying paper."
+title: "Temporal Evasion Under Memory-Based Exclusion: Greedy Scheduling Benchmarks and Independent Q-Learning in the Diner's Dilemma"
+version: 1.0.0
+date-released: 2026-12-20
+type: software
+authors:
+  - name: "MANOJ BORKAR"
+repository-code: "https://github.com/m4noj/temporal-evasion"
+abstract: >-
+  Reproducible source code, simulation outputs, figures, and manuscript for a
+  computational study of action timing under noisy leaky-memory monitoring and
+  temporary exclusion in a repeated cost-sharing social dilemma.
+keywords:
+  - Diner's Dilemma
+  - Q-learning
+  - multi-agent systems
+  - imperfect monitoring
+  - temporary exclusion
+  - social dilemmas

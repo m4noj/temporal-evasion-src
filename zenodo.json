@@ -1,0 +1,20 @@
+{
+  "title": "Temporal Evasion Under Memory-Based Exclusion: Greedy Scheduling Benchmarks and Independent Q-Learning in the Diner's Dilemma",
+  "upload_type": "software",
+  "description": "Reproducible source code, raw replicate-level simulation outputs, figures, tests, and a 15-page research manuscript for an exploratory computational study of temporal action scheduling under noisy leaky-memory monitoring and temporary exclusion in a repeated cost-sharing game. The package includes a bounded analytical proposition, single-agent Q-learning experiments, an independent multi-agent extension, and a same-action-count temporal-shuffle replay.",
+  "creators": [
+    {
+      "name": "MANOJ BORKAR",
+      "affiliation": ""
+    }
+  ],
+  "keywords": [
+    "Diner's Dilemma",
+    "Q-learning",
+    "multi-agent reinforcement learning",
+    "imperfect monitoring",
+    "temporary exclusion",
+    "social dilemmas"
+  ],
+  "version": "1.0.0"
+}

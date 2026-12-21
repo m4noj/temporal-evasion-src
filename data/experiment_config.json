@@ -1,0 +1,92 @@
+{
+  "A": {
+    "replicates": 10,
+    "horizon": 20000,
+    "parameters": {
+      "lambda": 0.8,
+      "theta": 3.0,
+      "alpha": 0.05,
+      "beta": 0.9,
+      "K": [
+        1,
+        3,
+        6,
+        12
+      ]
+    },
+    "train_holdout_split": "first 5 seeds choose f; last 5 evaluate fixed f"
+  },
+  "B": {
+    "replicates_per_setting": 5,
+    "training_steps": 250000,
+    "evaluation_horizon": 50000,
+    "K": 3,
+    "parameters": [
+      {
+        "lambda": 0.5,
+        "theta": 1.2
+      },
+      {
+        "lambda": 0.7,
+        "theta": 2.2
+      },
+      {
+        "lambda": 0.8,
+        "theta": 2.0
+      },
+      {
+        "lambda": 0.8,
+        "theta": 3.0
+      },
+      {
+        "lambda": 0.9,
+        "theta": 3.5
+      }
+    ]
+  },
+  "C": {
+    "replicates_per_threshold": 5,
+    "training_steps": 80000,
+    "evaluation_rounds": 20000,
+    "N": 5,
+    "lambda": 0.8,
+    "alpha": 0.1,
+    "beta": 0.85,
+    "K": 8,
+    "thresholds": [
+      0.9,
+      1.3,
+      1.8,
+      2.2,
+      2.8,
+      3.5,
+      4.5
+    ]
+  },
+  "calibration": {
+    "replicates_per_threshold": 10,
+    "rounds": 50000,
+    "all_agents_cooperate": true,
+    "alpha": 0.1,
+    "lambda": 0.8,
+    "K": 8
+  },
+  "shuffle": {
+    "agent_sequences": 50,
+    "replay_replicates_per_pair": 20,
+    "thresholds": [
+      2.8,
+      3.5
+    ],
+    "common_random_numbers": true
+  },
+  "CI": "Two-sided 95% Student-t confidence intervals across independent replicate seeds. Agent observations within a run are not treated as independent replicates.",
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8"
+  },
+  "seed_scheme": "A: 41000-41009; B: 52000 + setting_index*100 + replicate; C: 63000 + threshold_index*100 + replicate; honest calibration: 74000 + int(theta*100) + replicate; shuffle replay seeds derive from training seed, agent index, and theta."
+}

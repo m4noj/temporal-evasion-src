@@ -1,0 +1,7 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The generated CSV data and figures in this research package are offered under
+CC BY 4.0, subject to the provenance note in SOURCE_PROVENANCE.md. Cite the
+paper and the archived software/data release when reusing them.
+
+https://creativecommons.org/licenses/by/4.0/
