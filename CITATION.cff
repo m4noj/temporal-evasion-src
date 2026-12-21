@@ -6,7 +6,7 @@ date-released: 2026-12-20
 type: software
 authors:
   - name: "MANOJ BORKAR"
-repository-code: "https://github.com/m4noj/temporal-evasion"
+repository-code: "https://github.com/m4noj/temporal-evasion-src"
 abstract: >-
   Reproducible source code, simulation outputs, figures, and manuscript for a
   computational study of action timing under noisy leaky-memory monitoring and
